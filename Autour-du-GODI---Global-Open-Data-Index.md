@@ -1,5 +1,10 @@
 Dans cette partie nous allons noter toute la documentation et la bibliographie utile à comprendre et utiliser l'index global de l'open data. 
 
+# Slides de Présentation de la session #1   
+
+* [Pour retrouver les slides de la présentation, c'est par ici](https://github.com/datactivist/OpenDataMedias2/blob/master/GODI/Formation%20GODI%20-%20Open%20Data%20Media%202%20(1).pdf). 
+
+
 # 1 - Les basiques
 
 * Site de l’index (carte, classement ) : [index.okfn.org](https://index.okfn.org/)     
