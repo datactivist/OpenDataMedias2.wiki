@@ -1,0 +1,1 @@
+Dans cette partie nous allons noter toute la documentation et la bibliographie utile à l'index global de l'open data. 
