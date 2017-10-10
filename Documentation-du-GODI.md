@@ -1,5 +1,14 @@
 Dans cette partie nous allons noter toute la documentation et la bibliographie utile à comprendre et utiliser l'index global de l'open data. 
 
+# 1 - Les basiques
+
+* Site de l’index (carte, classement ) : [index.okfn.org](https://index.okfn.org/)     
+* Questionnaire : [demo.census.okfn.org](http://demo.census.okfn.org/)     
+* Documentation : [FAQs](http://census.okfn.org/en/latest/#faqs)    
+* Forum : [discuss.okfn.org/c/open-data-index](https://discuss.okfn.org/c/open-data-index) 
+
+# 2 - Documentation 
+
 ### Tutorial (en anglais)
 * [global.survey.okfn.org/tutorial](http://global.survey.okfn.org/tutorial/)
 
