@@ -32,5 +32,8 @@ Qu’est-ce que nous mesurons exactement ?
 ### Le rapport “The State of Open Government Data in 2017”  
 * [A lire ici en pdf](https://blog.okfn.org/files/2017/06/FinalreportTheStateofOpenGovernmentDatain2017.pdf)
 
+### Open Data Inventory 2016 
+[Inventaire précis des données statistiques nationales par pays](http://odin.opendatawatch.com/Report/countryProfile/CIV?appConfigId=3)
+
 ### Article de blog de Tricia, la personne qui s’est occupée de rentrer les jeux de données pour les pays d’Afrique du Sud-Est
 * [Sur le blog d'OKI](https://blog.okfn.org/2017/02/23/measuring-the-openness-of-government-data-in-southern-africa-the-experience-of-a-godi-contributor/)
